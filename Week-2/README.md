@@ -1,4 +1,4 @@
-# Week-2: Customer Churn Prediction
+# Week-2:Customer Churn Prediction Using Logistic Regression
 
 ## Project Overview
 

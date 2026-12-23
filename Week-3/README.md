@@ -70,8 +70,9 @@ The Elbow Method is used to determine the suitable number of clusters, and Stand
 15. Interpret customer segments.
 
 ## Outputs
-HISTOGRAM:
-Annual Income Distribution:
+HISTOGRAM:/n
+Annual Income Distribution:/n
+
 <img width="656" height="621" alt="image" src="https://github.com/user-attachments/assets/be04e56d-0b80-45c6-bd46-abf9168d5903" />
 Spending Score Distribution
 <img width="795" height="607" alt="image" src="https://github.com/user-attachments/assets/7ee879c9-70dd-4d2d-bb3f-04396208ceff" />

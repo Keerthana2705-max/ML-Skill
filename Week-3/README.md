@@ -77,7 +77,7 @@ The Elbow Method is used to determine the suitable number of clusters, and Stand
 <h3>Spending Score Distribution</h3>
 <img width="795" height="607" alt="image" src="https://github.com/user-attachments/assets/7ee879c9-70dd-4d2d-bb3f-04396208ceff" />
 <h2>BOX PLOT:</h2>
-Annual Income
+<h3>Annual Income</h3>
 <img width="696" height="587" alt="image" src="https://github.com/user-attachments/assets/44d47362-d5c0-4f75-9bf9-f468c9674805" />
 <h3>Spending Score</h3>
 <img width="857" height="632" alt="image" src="https://github.com/user-attachments/assets/50271d3c-a93a-4722-b84d-8e96e4737ff9" />

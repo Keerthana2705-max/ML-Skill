@@ -69,6 +69,23 @@ The Elbow Method is used to determine the suitable number of clusters, and Stand
 14. Calculate the Silhouette Score.
 15. Interpret customer segments.
 
+## Outputs
+HISTOGRAM:
+Annual Income Distribution:
+<img width="656" height="621" alt="image" src="https://github.com/user-attachments/assets/be04e56d-0b80-45c6-bd46-abf9168d5903" />
+Spending Score Distribution
+<img width="795" height="607" alt="image" src="https://github.com/user-attachments/assets/7ee879c9-70dd-4d2d-bb3f-04396208ceff" />
+BOX PLOT:
+Annual Income
+<img width="696" height="587" alt="image" src="https://github.com/user-attachments/assets/44d47362-d5c0-4f75-9bf9-f468c9674805" />
+Spending Score
+<img width="857" height="632" alt="image" src="https://github.com/user-attachments/assets/50271d3c-a93a-4722-b84d-8e96e4737ff9" />
+ELBOW METHOD:
+<img width="896" height="587" alt="image" src="https://github.com/user-attachments/assets/b058abb6-b52f-4dd9-bb09-50bf2d623bb9" />
+SCATTER PLOT:
+Customer Segmentation using K-Means
+<img width="1072" height="768" alt="Screenshot 2026-12-23 093936" src="https://github.com/user-attachments/assets/30559b33-229a-4f57-83a0-0eb652bd8564" />
+
 ## Results
 The K-Means algorithm groups customers into five segments based on their income and spending behaviour.
 
@@ -89,5 +106,3 @@ Week-3-Customer-Segmentation/
 └── Mall_Customers.csv
 ```
 
-## Author
-Machine Learning Skill Development – Week 3

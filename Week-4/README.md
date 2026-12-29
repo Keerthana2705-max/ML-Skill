@@ -177,6 +177,8 @@ The project includes the following visualizations:
 
 <h3>Actual Price vs Predicted Price</h3>
   <Figure size 640x480 with 1 Axes><img width="563" height="453" alt="image" src="https://github.com/user-attachments/assets/8662dace-7d27-4e30-af45-d017f5fa95fe" />
+
+
 These plots help analyze the impact of regularization on model accuracy and prediction performance.
 
 ## Results and Analysis

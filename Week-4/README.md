@@ -165,20 +165,18 @@ For each alpha value:
 ### 11. Data Visualization
 
 The project includes the following visualizations:
-<ol>
-- <li>Alpha vs R² Score</li>
+
+<h3>Alpha vs R² Score</h3>
   <Figure size 640x480 with 1 Axes><img width="576" height="457" alt="image" src="https://github.com/user-attachments/assets/c7819326-f590-4a21-9466-8ac9ed0fd8c1" />
 
-- <li>Alpha vs RMSE</li>
+<h3>Alpha vs RMSE</h3>
   <Figure size 640x480 with 1 Axes><img width="567" height="457" alt="image" src="https://github.com/user-attachments/assets/34e4993b-7d99-49a0-826d-354076530f3d" />
 
-- <li>Alpha vs MAE</li>
+<h3>Alpha vs MAE</h3>
 <Figure size 640x480 with 1 Axes><img width="563" height="457" alt="image" src="https://github.com/user-attachments/assets/ebf7c990-82f6-439a-b9d1-1e541a4c4436" />
 
-- <li>Actual Price vs Predicted Price</li>
+<h3>Actual Price vs Predicted Price</h3>
   <Figure size 640x480 with 1 Axes><img width="563" height="453" alt="image" src="https://github.com/user-attachments/assets/8662dace-7d27-4e30-af45-d017f5fa95fe" />
-
-</ol>
 These plots help analyze the impact of regularization on model accuracy and prediction performance.
 
 ## Results and Analysis

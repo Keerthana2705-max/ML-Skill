@@ -162,6 +162,27 @@ For each alpha value:
 - Calculate R² score.
 - Store the results in a comparison DataFrame.
 
+## Alpha Value Comparison
+
+Different alpha values were tested to analyze their impact on Ridge Regression prediction accuracy.
+
+| Alpha (α) | MAE | RMSE | R² Score |
+|-----------|----------:|----------:|----------:|
+| 0.01 | 11.3233 | 14.9460 | 0.57445 |
+| 0.1  | 11.3096 | 14.9457 | 0.57447 |
+| 1    | 11.1864 | 14.9538 | 0.57401 |
+| 10   | 11.2952 | 15.3464 | 0.55135 |
+| 100  | 16.3202 | 18.8769 | 0.32117 |
+
+### Observation
+
+- Alpha values from 0.01 to 1 provide similar prediction accuracy.
+- Alpha = 1 achieves the lowest MAE.
+- Increasing alpha to 10 and 100 reduces the R² score and increases prediction errors.
+- A very high alpha value causes stronger regularization and may lead to underfitting.
+
+Alpha = 1 provides the best MAE among the tested values and offers a reasonable regularization level for this dataset.
+
 ### 11. Data Visualization
 
 The project includes the following visualizations:

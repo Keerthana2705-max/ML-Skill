@@ -176,7 +176,7 @@ The project includes the following visualizations:
 <Figure size 640x480 with 1 Axes><img width="563" height="457" alt="image" src="https://github.com/user-attachments/assets/ebf7c990-82f6-439a-b9d1-1e541a4c4436" />
 
 <h3>Actual Price vs Predicted Price</h3>
-  <Figure size 640x480 with 1 Axes><img width="563" height="453" alt="image" src="https://github.com/user-attachments/assets/8662dace-7d27-4e30-af45-d017f5fa95fe" />
+<Figure size 640x480 with 1 Axes><img width="563" height="453" alt="image" src="https://github.com/user-attachments/assets/f62f6c94-988f-49ee-ae61-e854d64e9091" />
 
 
 These plots help analyze the impact of regularization on model accuracy and prediction performance.
@@ -210,6 +210,7 @@ The best alpha value should be selected based on testing or validation performan
 - Alpha vs RMSE visualization
 - Alpha vs MAE visualization
 - Actual vs Predicted Price visualization
+-Best Alpha,RMSE,MAE,R2 Score Value
 
 ## Conclusion
 
